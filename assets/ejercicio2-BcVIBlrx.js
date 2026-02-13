@@ -1,0 +1,1 @@
+import"./main-Bbf0-IeJ.js";let t=document.getElementById("contador"),c=document.getElementById("reset"),e=0;t.textContent="Clics: 0";t.addEventListener("click",n=>{n.preventDefault(),e++,t.textContent=`Clics: ${e} `});c.addEventListener("click",n=>{n.preventDefault(),e=0,t.textContent=`Clics: ${e} `});

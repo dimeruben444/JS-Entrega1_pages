@@ -1,0 +1,1 @@
+import"./main-Bbf0-IeJ.js";let e=document.getElementById("camColor");function r(){var o="#"+Math.floor(Math.random()*16777215).toString(16);return o}e.addEventListener("click",o=>{o.preventDefault();let t=r();document.body.style.backgroundColor=t,e.style.color=t});
